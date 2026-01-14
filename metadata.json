@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Research Artifact Finder",
+  "description": "Discover recent research papers (2023+) that include open-source code, datasets, or artifacts, with advanced keyword filtering and Google Search grounding.",
+  "requestFramePermissions": []
+}
